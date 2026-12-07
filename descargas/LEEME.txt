@@ -1,7 +1,11 @@
-Coloque aqui los archivos que se descargan desde el sitio (los nombres deben coincidir con los enlaces de index.html):
-  EcuaCubicas_1.0_Setup.exe    instalador de Windows (el normal: gratuita y Estudiante)
-  EcuaCubicas_1.0.apk          Android, firmado con su keystore
-  TermoAgua_1.0_Setup.exe
-  TermoAgua_1.0.apk
-NO publique aqui el instalador "_Pro" de EcuaCubicas: lleva la base completa y es solo para quien compra.
-Quite este LEEME.txt antes de subir si no quiere que sea visible.
+Los instaladores y APK NO van en esta carpeta: se publican como archivos de una
+"Release" de GitHub (pestaña Releases del repositorio) y los botones de
+index.html apuntan a esos archivos.
+
+  v1.1      EcuaCubicas_1.1_Setup.exe   (un solo instalador: gratuita, Estudiante y Pro)
+            EcuaCubicasMovil.apk
+  eng-v1.0  EcuaCubicas_eng_1.0_Setup.exe
+            EcuaCubicasMovil_eng.apk
+  v1.0      TermoAgua_1.0_Setup.exe, TermoAgua.apk  (y los archivos viejos de EcuaCubicas 1.0)
+
+Al publicar una versión nueva, cree otra Release y cambie los enlaces de index.html.
